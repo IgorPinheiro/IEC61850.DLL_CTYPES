@@ -67,7 +67,7 @@ def main():
     conn = lib.IedConnection_create()
     err = ctypes.c_int()
 
-    lib.IedConnection_connect(conn, ctypes.byref(err), b"10.241.28.148", 102)
+    lib.IedConnection_connect(conn, ctypes.byref(err), b"192.168.10.11", 102)
 
     if err.value != 0:
         print(f"Erro na conexão. Código: {err.value}")
